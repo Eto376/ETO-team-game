@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 230 28% 10%;
+  --foreground: 0 0% 100%;
+  --card: 230 28% 12%;
+  --card-foreground: 0 0% 100%;
+  --popover: 230 28% 12%;
+  --popover-foreground: 0 0% 100%;
+  --primary: 317 90% 54%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 317 90% 44%;
+  --secondary-foreground: 0 0% 100%;
+  --tertiary: 186 89% 53%;
+  --tertiary-foreground: 0 0% 100%;
+  --accent: 52 98% 56%;
+  --accent-foreground: 0 0% 0%;
+  --neutral: 230 28% 10%;
+  --neutral-foreground: 0 0% 100%;
+  --muted: 0 0% 26%;
+  --muted-foreground: 0 0% 74%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 100%;
+  --success: 145 63% 42%;
+  --success-foreground: 0 0% 100%;
+  --warning: 32 98% 50%;
+  --warning-foreground: 0 0% 0%;
+  --border: 0 0% 26%;
+  --input: 0 0% 26%;
+  --ring: 317 90% 54%;
+  --radius: 1rem;
+}
+
+html,
+body {
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+  font-family: "Nunito Sans", sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-sans text-foreground;
+  }
+  p,
+  span,
+  div,
+  a {
+    @apply text-foreground;
+  }
+}
+
+@layer utilities {
+  .text-gradient-1 {
+    background: linear-gradient(135deg, hsl(317, 90%, 54%), hsl(186, 89%, 53%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-2 {
+    background: linear-gradient(135deg, hsl(52, 98%, 56%), hsl(317, 90%, 54%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glow-border {
+    border: 2px solid transparent;
+    background: linear-gradient(hsl(var(--background)), hsl(var(--background)))
+        padding-box,
+      linear-gradient(90deg, hsl(317, 90%, 54%), hsl(186, 89%, 53%)) border-box;
+  }
+}
